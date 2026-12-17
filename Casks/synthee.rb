@@ -8,7 +8,7 @@ cask "synthee" do
   homepage "https://synthee.ai"
 
   # Installa automaticamente Docker Desktop se non è già presente sul Mac
-  depends_on cask: "docker"
+  depends_on cask: "docker-desktop"
   depends_on arch: :arm64
 
   app "Synthee Enterprise Edition.app"
