@@ -12,6 +12,10 @@ brew install --cask synthee
 
 > **Note:** Docker Desktop (`docker-desktop`) will be installed automatically if it is not already present on your Mac.
 
+## Already have Docker Desktop installed manually?
+
+Use brew install --cask --skip-cask-deps synthee
+
 ## Upgrade
 
 ```bash
